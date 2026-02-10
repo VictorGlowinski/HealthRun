@@ -1,0 +1,1216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmprogression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmprogression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmobjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmobjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmmoncompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmmoncompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmexercice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmexercice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmcommentaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmcommentaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmajoutcomm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmajoutcomm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frminfopaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frminfopaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmtarif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmtarif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmfonctionnalite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmfonctionnalite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmfaq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmfaq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmachatplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmachatplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|c:\\users\\victor\\source\\repos\\architecture - healthrun\\architecture - healthrun\\accueil\\frmaccueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmaccueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmajoutobjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmajoutobjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\connection\\frmcreationcompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\connection\\frmcreationcompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\connection\\frmconnexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\connection\\frmconnexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmmdicompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmmdicompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\connection\\frmcreationcompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\connection\\frmcreationcompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\connection\\frmcreationcompte.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\connection\\frmcreationcompte.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\connection\\frmconnexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\connection\\frmconnexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmprogression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmprogression.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmprogression.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmprogression.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmpaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmobjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmobjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmmoncompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmmoncompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmmoncompte.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmmoncompte.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmmdicompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmmdicompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmtarif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmtarif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmfonctionnalite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmfonctionnalite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmfaq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmfaq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmcontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmachatplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmachatplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmaccueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmaccueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmexercice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmexercice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmcommentaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmcommentaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmajoutobjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmajoutobjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmajoutcomm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmajoutcomm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frminfopaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frminfopaiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmfonctionnalite.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmfonctionnalite.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmexercice.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmexercice.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmmdicompte.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmmdicompte.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmachatplan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmachatplan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmtarif.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmtarif.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmfaq.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmfaq.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\accueil\\frmaccueil.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\accueil\\frmaccueil.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmplan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmplan.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmpaiement.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmpaiement.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmobjectif.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmobjectif.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmcommentaire.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmcommentaire.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmajoutobjectif.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmajoutobjectif.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\compte\\frmajoutcomm.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\compte\\frmajoutcomm.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\architecture - healthrun\\connection\\frmconnexion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6C4C261-47F6-460E-B276-5647AC020207}|Architecture - HealthRun\\Architecture - HealthRun.csproj|solutionrelative:architecture - healthrun\\connection\\frmconnexion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmMonCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMdiCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmMdiCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmMonCompte.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmMonCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmConnexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmConnexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmConnexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmConnexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmContact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmContact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmTarif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmTarif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmTarif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmTarif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmCreationCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmCreationCompte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmCreationCompte.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutObjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmAjoutObjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutComm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmAjoutComm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutComm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmAjoutComm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutObjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Architecture - HealthRun\\FrmAjoutObjectif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmAccueil.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAccueil.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmAccueil.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAccueil.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmAccueil.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-20T15:57:29.931Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmAjoutComm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutComm.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmAjoutComm.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutComm.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmAjoutComm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:38:02.78Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmTarif.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmTarif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmTarif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmTarif.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmTarif.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T08:51:08.379Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmInfoPaiement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmInfoPaiement.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmInfoPaiement.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmInfoPaiement.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmInfoPaiement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T13:43:50.093Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmCommentaire.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmCommentaire.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmCommentaire.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmCommentaire.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmCommentaire.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-26T08:53:36.707Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmExercice.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmExercice.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmExercice.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmExercice.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmExercice.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:34:12.918Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmMonCompte.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMonCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmMonCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMonCompte.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmMonCompte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:40:10.358Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmObjectif.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmObjectif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmObjectif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmObjectif.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmObjectif.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-20T16:09:51.885Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmPaiement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPaiement.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmPaiement.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPaiement.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmPaiement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T15:08:37.001Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPlan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPlan.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmPlan.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPlan.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmPlan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-26T08:54:14.083Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmProgression.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmProgression.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmProgression.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmProgression.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmProgression.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T15:30:30.677Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmFonctionnalite.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFonctionnalite.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmFonctionnalite.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFonctionnalite.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmFonctionnalite.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T16:14:49.538Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmFAQ.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFAQ.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmFAQ.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFAQ.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmFAQ.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-08T16:05:54.92Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmContact.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmContact.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmContact.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmContact.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmContact.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:47:32.486Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmAchatPlan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAchatPlan.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmAchatPlan.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAchatPlan.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmAchatPlan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T13:19:12.457Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmAjoutObjectif.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutObjectif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmAjoutObjectif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutObjectif.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmAjoutObjectif.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T16:38:22.571Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmCreationCompte.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmCreationCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Connection\\FrmCreationCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmCreationCompte.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Connection\\FrmCreationCompte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T12:52:49.789Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmConnexion.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmConnexion.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Connection\\FrmConnexion.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmConnexion.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Connection\\FrmConnexion.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:02:27.698Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmMdiCompte.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMdiCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmMdiCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMdiCompte.cs [Design]",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmMdiCompte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T14:52:42.344Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmCreationCompte.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmCreationCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Connection\\FrmCreationCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmCreationCompte.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Connection\\FrmCreationCompte.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAA4wB8AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:04:08.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\SessionManager.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\SessionManager.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\SessionManager.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\SessionManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T14:34:47.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Program.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Program.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Program.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T07:48:38.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmCreationCompte.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmCreationCompte.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Connection\\FrmCreationCompte.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmCreationCompte.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Connection\\FrmCreationCompte.Designer.cs",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAewJcAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:13:22.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmConnexion.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmConnexion.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Connection\\FrmConnexion.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmConnexion.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Connection\\FrmConnexion.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAwwEAAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:04:21.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FrmProgression.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmProgression.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmProgression.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmProgression.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmProgression.Designer.cs",
+              "ViewState": "AQIAAHcAAAAAAAAAAAAewIgAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-28T14:41:35.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FrmProgression.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmProgression.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmProgression.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmProgression.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmProgression.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAApwCIAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-11T13:24:33.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FrmPlan.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPlan.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmPlan.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPlan.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmPlan.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAMwA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:12:51.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FrmPaiement.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPaiement.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmPaiement.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPaiement.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmPaiement.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAewA8AAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T15:08:43.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FrmObjectif.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmObjectif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmObjectif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmObjectif.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmObjectif.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowC0AAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-20T16:23:28.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FrmMonCompte.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMonCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmMonCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMonCompte.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmMonCompte.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEAAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T11:14:29.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FrmMonCompte.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMonCompte.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmMonCompte.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMonCompte.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmMonCompte.Designer.cs",
+              "ViewState": "AQIAAIgAAAAAAAAAAAAewKIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T12:30:11.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FrmMdiCompte.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMdiCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmMdiCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMdiCompte.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmMdiCompte.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAcwBIAAABoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-13T18:55:34.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FrmTarif.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmTarif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmTarif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmTarif.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmTarif.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:41:41.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FrmFonctionnalite.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFonctionnalite.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmFonctionnalite.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFonctionnalite.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmFonctionnalite.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T16:14:51.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FrmFAQ.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFAQ.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmFAQ.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFAQ.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmFAQ.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAADgvxIAAAB8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T14:31:04.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FrmContact.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmContact.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmContact.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmContact.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmContact.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T15:13:12.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FrmAchatPlan.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAchatPlan.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmAchatPlan.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAchatPlan.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmAchatPlan.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T13:28:10.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FrmAccueil.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAccueil.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmAccueil.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAccueil.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmAccueil.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADoAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T15:55:48.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FrmExercice.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmExercice.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmExercice.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmExercice.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmExercice.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAowC4AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:47:49.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FrmCommentaire.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmCommentaire.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmCommentaire.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmCommentaire.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmCommentaire.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAASwD4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:31:47.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FrmAjoutObjectif.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutObjectif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmAjoutObjectif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutObjectif.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmAjoutObjectif.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAwwBYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:18:13.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FrmAjoutComm.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutComm.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmAjoutComm.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutComm.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmAjoutComm.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwDAAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T08:37:47.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FrmInfoPaiement.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmInfoPaiement.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmInfoPaiement.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmInfoPaiement.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmInfoPaiement.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T13:49:53.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FrmFonctionnalite.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFonctionnalite.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmFonctionnalite.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFonctionnalite.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmFonctionnalite.Designer.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAewFsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T15:15:59.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FrmExercice.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmExercice.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmExercice.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmExercice.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmExercice.Designer.cs",
+              "ViewState": "AQIAAJAAAAAAAAAAAAAowCMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:22:21.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FrmMdiCompte.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMdiCompte.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmMdiCompte.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmMdiCompte.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmMdiCompte.Designer.cs",
+              "ViewState": "AQIAAGoAAAAAAAAAAAAewHsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T15:41:40.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FrmAchatPlan.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAchatPlan.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmAchatPlan.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAchatPlan.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmAchatPlan.Designer.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAewHYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T13:28:17.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "FrmAccueil.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAccueil.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmAccueil.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmAccueil.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmAccueil.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJAAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-08T07:26:04.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FrmTarif.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmTarif.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmTarif.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmTarif.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmTarif.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:43:52.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "FrmFAQ.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFAQ.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Accueil\\FrmFAQ.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Accueil\\FrmFAQ.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Accueil\\FrmFAQ.Designer.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAgwD0AAABrAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:39:34.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "FrmPlan.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPlan.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmPlan.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPlan.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmPlan.Designer.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAewEUAAACEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:21:52.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "FrmObjectif.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmObjectif.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmObjectif.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmObjectif.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmObjectif.Designer.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAowFoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:13:59.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "FrmPaiement.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPaiement.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmPaiement.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmPaiement.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmPaiement.Designer.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAewEoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:25:43.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "FrmAjoutObjectif.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutObjectif.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmAjoutObjectif.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutObjectif.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmAjoutObjectif.Designer.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAewHUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:18:32.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "FrmCommentaire.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmCommentaire.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmCommentaire.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmCommentaire.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmCommentaire.Designer.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAewDMAAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:20:32.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "FrmAjoutComm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutComm.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Compte\\FrmAjoutComm.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Compte\\FrmAjoutComm.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Compte\\FrmAjoutComm.Designer.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAewFMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:16:40.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "FrmConnexion.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmConnexion.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\Connection\\FrmConnexion.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\Connection\\FrmConnexion.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\Connection\\FrmConnexion.Designer.cs",
+              "ViewState": "AQIAAH0AAAAAAAAAAAAewI4AAAB0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T09:15:31.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "FrmMonCompte.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmMonCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmMonCompte.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T17:22:02.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "FrmMdiCompte.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMdiCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmMdiCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMdiCompte.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmMdiCompte.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T14:52:44.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "FrmMonCompte.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmMonCompte.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmMonCompte.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T15:32:49.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "FrmMonCompte.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmMonCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmMonCompte.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmMonCompte.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAlwBoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:41:31.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "FrmConnexion.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmConnexion.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmConnexion.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmConnexion.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmConnexion.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-28T14:22:04.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "FrmConnexion.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmConnexion.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmConnexion.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmConnexion.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmConnexion.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-20T16:34:00.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "FrmContact.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmContact.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmContact.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmContact.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmContact.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T16:16:08.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "FrmTarif.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmTarif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmTarif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmTarif.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmTarif.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:54:04.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "FrmTarif.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmTarif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmTarif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmTarif.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmTarif.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAIA9wCMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T14:54:16.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "FrmCreationCompte.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmCreationCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmCreationCompte.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T16:16:10.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "FrmCreationCompte.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmCreationCompte.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmCreationCompte.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAA7wDEAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-28T14:49:17.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "FrmCreationCompte.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.Designer.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmCreationCompte.Designer.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmCreationCompte.Designer.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmCreationCompte.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-10T13:27:31.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "FrmAjoutObjectif.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutObjectif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmAjoutObjectif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutObjectif.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmAjoutObjectif.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T14:49:13.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "FrmAjoutComm.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutComm.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmAjoutComm.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutComm.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmAjoutComm.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-28T15:14:11.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "FrmAjoutComm.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutComm.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmAjoutComm.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutComm.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmAjoutComm.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-26T08:55:48.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "FrmAjoutObjectif.cs",
+              "DocumentMoniker": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutObjectif.cs",
+              "RelativeDocumentMoniker": "Architecture - HealthRun\\FrmAjoutObjectif.cs",
+              "ToolTip": "C:\\Users\\Victor\\source\\repos\\Architecture - HealthRun\\Architecture - HealthRun\\FrmAjoutObjectif.cs",
+              "RelativeToolTip": "Architecture - HealthRun\\FrmAjoutObjectif.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-25T14:49:16.698Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

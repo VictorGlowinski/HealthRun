@@ -1,0 +1,106 @@
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.exe.config
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.exe
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.pdb
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.AssemblyReference.cache
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAccueil.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmConnexion.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.Properties.Resources.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.GenerateResource.cache
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.CoreCompileInputs.cache
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.exe
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.pdb
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmMonCompte.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmObjectif.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAjoutObjectif.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmCreationCompte.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmFonctionnalite.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmContact.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmFAQ.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmTarif.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmProgression.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.exe.config
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.exe
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.pdb
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.AssemblyReference.cache
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmContact.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmFAQ.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmCreationCompte.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAjoutObjectif.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAccueil.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmConnexion.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmFonctionnalite.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmMonCompte.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmObjectif.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmProgression.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmTarif.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.Properties.Resources.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.GenerateResource.cache
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.CoreCompileInputs.cache
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.exe
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.pdb
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmCommentaire.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAjoutComm.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmPlan.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmExercice.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmPaiement.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.exe.config
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.exe
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.pdb
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.AssemblyReference.cache
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAjoutComm.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmCommentaire.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmContact.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmExercice.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmFAQ.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmCreationCompte.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAjoutObjectif.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAccueil.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmConnexion.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmFonctionnalite.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmMonCompte.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmObjectif.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmPaiement.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmPlan.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmProgression.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmTarif.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.Properties.Resources.resources
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.GenerateResource.cache
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.CoreCompileInputs.cache
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.exe
+C:\Users\Victor\source\repos\Architecture_-_HealthRun\Architecture_-_HealthRun\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.pdb
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAjoutComm.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmCommentaire.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmExercice.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmPaiement.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmPlan.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmMdiCompte.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.Accueil.FrmAchatPlan.resources
+C:\Users\Victor\source\repos\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.Accueil.FrmInfoPaiement.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.exe.config
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.exe
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\bin\Debug\Architecture - HealthRun.pdb
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.AssemblyReference.cache
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.Accueil.FrmAchatPlan.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.Accueil.FrmInfoPaiement.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAjoutComm.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmCommentaire.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmContact.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmExercice.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmFAQ.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmCreationCompte.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAjoutObjectif.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmAccueil.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmConnexion.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmFonctionnalite.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmMdiCompte.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmObjectif.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmPaiement.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmPlan.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmMonCompte.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmProgression.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.FrmTarif.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture___HealthRun.Properties.Resources.resources
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.GenerateResource.cache
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.csproj.CoreCompileInputs.cache
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.exe
+F:\Ancien bureau\Desktop\HEG\3eme\2eme semestre\Architecture\HealthRun_VictorGlowinski\Architecture - HealthRun\Architecture - HealthRun\obj\Debug\Architecture - HealthRun.pdb
